@@ -36,6 +36,7 @@ Image data: <http://irsa.ipac.caltech.edu/ibe/data/wise/merge/merge_p1bm_frm/>
 AllWISE reject table (428,787,253 detections): <http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_3.html#reject_tbl>  
 Multiepoch Photometry Database (42,759,337,365 entries): <http://wise2.ipac.caltech.edu/docs/release/allwise/expsup/sec1_3.html#mep_db>  
 
+See also: <https://github.com/trillian/trillian/issues/14>
 
 ---
 
